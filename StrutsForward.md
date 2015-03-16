@@ -1,8 +1,6 @@
-# Introduction
+Describes an `ActionForward` that is to be made available to an Action as a return value. An `ActionForward` is referenced by a logical name and encapsulates a URI. Instead of deprecated `contextRelative="true"` use `module="/some_module"`.
 
-Describes an ActionForward that is to be made available to an Action as a return value. An ActionForward is referenced by a logical name and encapsulates a URI. Instead of deprecated `contextRelative="true"` use `module="/some_module"`.
-
-# Details
+## Details
 
 Replacement for `<action><forward ... /></action>` elements of struts-config.xml.
 
