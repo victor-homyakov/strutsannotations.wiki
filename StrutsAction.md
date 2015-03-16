@@ -1,17 +1,15 @@
-# Introduction
+Describes an `ActionMapping` object that is to be used to process a request for a specific module-relative URI. Generates parameter for `EventDispatchAction` automatically.
 
-Describes an ActionMapping object that is to be used to process a request for a specific module-relative URI. Generates parameter for EventDispatchAction automatically.
-
-# Details
+## Details
 
 Replacement for `<form-bean ... />` and `<action ...></action>` elements of struts-config.xml.
 
 Default values:
 
-* `path`: "/" + uncapitalized name of the action class without the last "Action" (e.g. "/getCardsCount" for `GetCardsCountAction`)
-* `name`: uncapitalized canonical name of the form bean class ("actionForm" for `ActionForm.class`)
+* `path`: "/" + uncapitalized name of the action class without the last "Action" (e.g. `"/getCardsCount"` for `GetCardsCountAction`)
+* `name`: uncapitalized canonical name of the form bean class (`"actionForm"` for `ActionForm.class`)
 * `parameter`: list of dispatch methods for `EventDispatchAction`, empty otherwise
-* `scope`: "session"
+* `scope`: `"session"`
 
 To use annotations in entire project, replace Struts servlet in web.xml (changes in struts-config.xml are not required):
 
