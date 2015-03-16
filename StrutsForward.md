@@ -1,4 +1,4 @@
-Describes an `ActionForward` that is to be made available to an Action as a return value. An `ActionForward` is referenced by a logical name and encapsulates a URI. Instead of deprecated `contextRelative="true"` use `module="/some_module"`.
+Annotation for Struts Forward. Describes an `ActionForward` that is to be made available to an `Action` as a return value. An `ActionForward` is referenced by a logical name and encapsulates a URI. Instead of deprecated `contextRelative="true"` use `module="/some_module"`.
 
 ## Details
 
