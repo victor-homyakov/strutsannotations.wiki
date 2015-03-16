@@ -1,6 +1,6 @@
-Examples of annotated Struts actions.
+Example of annotated Struts actions.
 
-## Without annotations
+## Before (without annotations)
 
 **web.xml**
 
@@ -43,7 +43,7 @@ Examples of annotated Struts actions.
 </struts-config>
 ```
 
-## With annotations
+## After (with annotations)
 
 **web.xml**
 
@@ -65,7 +65,7 @@ Examples of annotated Struts actions.
   </servlet>
 ```
 
-**struts-config.xml**
+**struts-config.xml** (it is almost empty now)
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
