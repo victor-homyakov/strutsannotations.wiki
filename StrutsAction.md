@@ -1,4 +1,4 @@
-Describes an `ActionMapping` object that is to be used to process a request for a specific module-relative URI. Generates parameter for `EventDispatchAction` automatically.
+Annotation for Struts Action. Describes an `ActionMapping` object that is to be used to process a request for a specific module-relative URI. Generates parameter for `EventDispatchAction` automatically.
 
 ## Details
 
@@ -13,11 +13,15 @@ Default values:
 
 To use annotations in entire project, replace Struts servlet in web.xml (changes in struts-config.xml are not required):
 
-    <servlet-class>by.shade.strutsannotations.ActionServlet</servlet-class>
-    <!-- <servlet-class>org.apache.struts.action.ActionServlet</servlet-class> -->
+```xml
+  <servlet-class>by.shade.strutsannotations.ActionServlet</servlet-class>
+  <!-- <servlet-class>org.apache.struts.action.ActionServlet</servlet-class> -->
+```
 
-To use annotations in one module, insert in struts-config.xml for this module:
+To use annotations just in one module, insert in struts-config.xml for this module:
 
-    <struts-config>
-      <plug-in className="by.shade.strutsannotations.plugin.StrutsAnnotationsPlugin" />
-    </struts-config>
+```xml
+<struts-config>
+  <plug-in className="by.shade.strutsannotations.plugin.StrutsAnnotationsPlugin" />
+</struts-config>
+```
